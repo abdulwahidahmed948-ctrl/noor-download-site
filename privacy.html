@@ -77,10 +77,51 @@
           </ul>
 
           <h2>Browser extension</h2>
-          <p>The extension talks to the desktop app through a local native-messaging host on your
-            own computer. It does not send your browsing data to us. It needs access to downloads
-            and to the pages where you use its video button, and it asks the browser for the
-            permissions it needs.</p>
+          <p>NOOR Download for Chrome is a local bridge to the desktop application. It contains no
+            analytics, advertising or tracking code, and it does not send your data to us.</p>
+
+          <h3>What it accesses, and why</h3>
+          <ul>
+            <li><strong>Downloads.</strong> When Chrome starts a download, the extension reads its
+              URL, final URL, referrer, file name, size and MIME type, and observes the request and
+              response headers it needs to recognise the file and reproduce a form submission, so
+              the desktop app can fetch the same file.</li>
+            <li><strong>Cookies for that download.</strong> If the file needs your signed-in session,
+              it reads the cookies that would be sent to that exact URL and passes them with the
+              download.</li>
+            <li><strong>Page media.</strong> On a page it inspects HTML5 video and audio elements,
+              their addresses, size and duration, and may request a media playlist or manifest with
+              the page's cookies to list the available qualities. DRM-protected streams are reported,
+              not bypassed.</li>
+            <li><strong>Selected links.</strong> Only when you choose a right-click command, it reads
+              the links in the page or selection.</li>
+            <li><strong>Browser and proxy context.</strong> It sends the browser's name and version to
+              the app. If you turn on &ldquo;use the browser's proxy/VPN&rdquo;, it reads the browser's
+              proxy configuration, read-only, so the app can use the same route.</li>
+            <li><strong>Settings and status.</strong> Capture on/off, paused state, popup language,
+              last connection status and the reason a download was declined are stored in
+              <code>chrome.storage.local</code>; a short media list is kept in
+              <code>chrome.storage.session</code> for the open tab.</li>
+          </ul>
+
+          <h3>What is sent, and where</h3>
+          <p>For a download, the extension sends its URL, final URL, referrer, the cookies for that
+            URL, file name, size, MIME type, the posted form body when there is one, the browser's
+            name and version, and the proxy details when you enabled them. All of it goes only to
+            the NOOR Download application on the same computer through Chrome's native-messaging
+            host (<code>com.noordownload.host</code>); the host passes it to the app over a
+            loopback-only, token-authenticated channel. It is not sent to us or to any third party,
+            and is not sold.</p>
+          <p>If you pair the app with another NOOR Download server, the extension sends that
+            download's URL and your pairing token to the server address you entered, over HTTPS.
+            That transfer is your choice and is off until you pair a server; cookies are not sent
+            there.</p>
+
+          <h3>What is kept</h3>
+          <p>Settings and status stay in local browser storage until you remove the extension or
+            clear its data. Short-lived request, proxy and media details are kept in memory only and
+            expire within minutes. The extension does not store cookies or a browsing history. Files
+            you download stay in the folder you chose in the desktop app.</p>
 
           <h2>Contact</h2>
           <p>Questions about this policy can be opened on the <a href="https://github.com/abdulwahidahmed948-ctrl/noor-download-site/issues" target="_blank"
