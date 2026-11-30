@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://abdulwahidahmed948-ctrl.github.io/noor-download-site/sitemap.xml

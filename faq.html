@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FAQ - NOOR Download</title>
+  <meta name="description" content="Answers about NOOR Download: requirements, browsers, YouTube, torrents, checksums, SmartScreen and Arabic.">
+  <meta name="theme-color" content="#7c3aed">
+  <link rel="canonical" href="https://abdulwahidahmed948-ctrl.github.io/noor-download-site/faq.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="NOOR Download">
+  <meta property="og:title" content="FAQ - NOOR Download">
+  <meta property="og:description" content="Answers about NOOR Download: requirements, browsers, YouTube, torrents, checksums, SmartScreen and Arabic.">
+  <meta property="og:url" content="https://abdulwahidahmed948-ctrl.github.io/noor-download-site/faq.html">
+  <meta property="og:image" content="https://abdulwahidahmed948-ctrl.github.io/noor-download-site/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/mark.png">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/lang-init.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/logo.png" width="34" height="34" alt="">
+        <span>NOOR Download</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"
+        aria-label="Menu">☰</button>
+      <nav class="nav" id="site-nav" aria-label="Menu">
+        <a href="index.html#features">Features</a>
+        <a href="index.html#screenshots">Screenshots</a>
+        <a href="index.html#download">Download</a>
+        <a href="index.html#install">Install</a>
+        <a href="changelog.html">Changelog</a>
+        <a href="faq.html" aria-current="page">FAQ</a>
+        <a href="index.html#support">Support</a>
+      </nav>
+      <a class="lang" href="ar/faq.html" data-lang="ar"
+        lang="ar" hreflang="ar" title="التبديل إلى العربية">العربية</a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="section">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="kicker">FAQ</p>
+          <h1 style="font-size:clamp(2rem,4vw,3rem)">Questions and troubleshooting</h1>
+          <p class="sub">Short answers about installing and using NOOR Download.</p>
+        </header>
+        <div class="faq">
+          <details open>
+            <summary>Is NOOR Download free?</summary>
+            <div class="answer"><p>Yes. It is free software under the GNU General Public License,
+              version 3 or later. There are no ads, no trial and no account.</p></div>
+          </details>
+          <details>
+            <summary>Which versions of Windows are supported?</summary>
+            <div class="answer"><p>Windows 10 and Windows 11, 64-bit. The installer is per-user by
+              default and does not require administrator rights.</p></div>
+          </details>
+          <details>
+            <summary>Does it work with my browser?</summary>
+            <div class="answer"><p>Browser integration is built for Chrome, Edge, Brave and Firefox.
+              The Chromium extension also works in Opera and Vivaldi. Add it through the browser
+              setup inside the app.</p></div>
+          </details>
+          <details>
+            <summary>Can it download YouTube videos?</summary>
+            <div class="answer"><p>Yes. NOOR Download uses yt-dlp for YouTube and more than 1,000
+              supported sites, and lets you pick the quality before the download starts.</p></div>
+          </details>
+          <details>
+            <summary>Can it handle torrents?</summary>
+            <div class="answer"><p>Yes. Magnet links and <code>.torrent</code> files are supported,
+              with peers, share ratio and the files inside a torrent.</p></div>
+          </details>
+          <details>
+            <summary>Where do my files go?</summary>
+            <div class="answer"><p>Downloads are sorted into categories such as Video, Music,
+              Documents and Programs, and each category&rsquo;s folder can be changed in the app.</p></div>
+          </details>
+          <details>
+            <summary>Why does Windows warn about the installer?</summary>
+            <div class="answer"><p>The installer is not code-signed yet, so SmartScreen may show
+              &ldquo;Windows protected your PC&rdquo;. Choose <strong>More info</strong>, then
+              <strong>Run anyway</strong>. You can check the file&rsquo;s SHA-256 first.</p></div>
+          </details>
+          <details id="checksum">
+            <summary>How do I verify the download?</summary>
+            <div class="answer">
+              <p>Open PowerShell in the folder that contains the setup file and run:</p>
+              <p><code>Get-FileHash .\NoorDownload-0.5.2-setup.exe -Algorithm SHA256</code></p>
+              <p>The result must be:</p>
+              <p><code>69097884ce5c30ab70dbc7939fda5f183d2f86dd916c6a6d000a553f1fe17887</code></p>
+              <p>This is the same value shown on the download panel. If it differs, delete the file
+                and download it again.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Is there an Arabic interface?</summary>
+            <div class="answer"><p>Yes. Arabic is fully mirrored, right to left, with the Iraqi flag
+              in the language picker. NOOR Download ships 86 interface languages in total.</p></div>
+          </details>
+          <details>
+            <summary>Does NOOR Download collect my data?</summary>
+            <div class="answer"><p>There is no account and no download history sent to us. Settings
+              and the download list stay on your PC. See the <a href="privacy.html">privacy
+              policy</a> for the details, including the update check.</p></div>
+          </details>
+          <details>
+            <summary>How do I uninstall it?</summary>
+            <div class="answer"><p>Open Windows Settings &rarr; Apps &rarr; Installed apps, find
+              NOOR Download and choose Uninstall. Your downloaded files are not removed.</p></div>
+          </details>
+          <details>
+            <summary>Something is still wrong. Where can I ask?</summary>
+            <div class="answer"><p>Open an issue on the <a href="https://github.com/abdulwahidahmed948-ctrl/noor-download-site/issues" target="_blank"
+              rel="noopener">public GitHub repository</a> with your Windows version, the NOOR
+              Download version from Help &rarr; About, and the steps that led to the problem.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="assets/logo.png" width="34" height="34" alt="">
+            <span>NOOR Download</span>
+          </div>
+          <p class="footer-tag">The download manager for Windows.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Product</h3>
+        <a href="index.html#features">Features</a>
+        <a href="index.html#screenshots">Screenshots</a>
+        <a href="index.html#download">Download</a>
+        <a href="index.html#install">Install</a>
+        </div>
+        <div class="footer-col">
+          <h3>Resources</h3>
+        <a href="changelog.html">Changelog</a>
+        <a href="faq.html">FAQ</a>
+        <a href="index.html#support">Support</a>
+        <a href="index.html#requirements">System requirements</a>
+        </div>
+        <div class="footer-col">
+          <h3>Legal</h3>
+          <a href="privacy.html">Privacy policy</a>
+          <a href="terms.html">Terms of use</a>
+          <a href="https://www.gnu.org/licenses/gpl-3.0.html" target="_blank" rel="noopener">License (GPL-3.0)</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> NOOR Download · NOOR Download is a fork of Mister Download Manager by Ahmed Nefzaoui, used under the GNU General Public License v3 or later.</span>
+        <a href="https://github.com/anefzaoui/misterdownloadmanager" target="_blank" rel="noopener">Mister Download Manager</a>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/site.js"></script>
+</body>
+</html>

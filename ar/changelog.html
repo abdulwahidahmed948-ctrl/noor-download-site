@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>سجل التغييرات — NOOR Download</title>
+  <meta name="description" content="ملاحظات إصدارات NOOR Download: 0.5.2 Hotfix و0.5.2 و0.5.1 و0.5.0.">
+  <meta name="theme-color" content="#7c3aed">
+  <link rel="canonical" href="https://abdulwahidahmed948-ctrl.github.io/noor-download-site/ar/changelog.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="NOOR Download">
+  <meta property="og:title" content="سجل التغييرات — NOOR Download">
+  <meta property="og:description" content="ملاحظات إصدارات NOOR Download: 0.5.2 Hotfix و0.5.2 و0.5.1 و0.5.0.">
+  <meta property="og:url" content="https://abdulwahidahmed948-ctrl.github.io/noor-download-site/ar/changelog.html">
+  <meta property="og:image" content="https://abdulwahidahmed948-ctrl.github.io/noor-download-site/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../assets/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="../assets/mark.png">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <script src="../assets/lang-init.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">انتقل إلى المحتوى</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../index.html">
+        <img src="../assets/logo.png" width="34" height="34" alt="">
+        <span>NOOR Download</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"
+        aria-label="القائمة">☰</button>
+      <nav class="nav" id="site-nav" aria-label="القائمة">
+        <a href="../index.html#features">المزايا</a>
+        <a href="../index.html#screenshots">لقطات الشاشة</a>
+        <a href="../index.html#download">التنزيل</a>
+        <a href="../index.html#install">التثبيت</a>
+        <a href="changelog.html" aria-current="page">سجل التغييرات</a>
+        <a href="faq.html">الأسئلة الشائعة</a>
+        <a href="../index.html#support">الدعم</a>
+      </nav>
+      <a class="lang" href="../changelog.html" data-lang="en"
+        lang="en" hreflang="en" title="Switch to English">English</a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="section">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="kicker">سجل التغييرات</p>
+          <h1 style="font-size:clamp(2rem,4vw,3rem)">ما الجديد</h1>
+          <p class="sub">ملاحظات الإصدارات المستقرة لنظام Windows.</p>
+        </header>
+        <div class="prose">
+          <h2>0.5.2 Hotfix — 29 November 2026</h2>
+          <ul>
+            <li>إغلاق النافذة الرئيسية يُنهي NOOR Download الآن، كما تفعل أي نافذة عادية. تُنقل
+              القوائم القديمة التي كانت تُبقي التطبيق يعمل مرة واحدة إلى الإنهاء؛ ويبقى الخيار
+              متاحاً في الخيارات ← عام.</li>
+            <li>تبدأ تنزيلات الفيديو أسرع: يُبحث عن الصفحة مرة واحدة وتُعاد النتيجة، ويثبّت
+              Windows نسخة yt-dlp المجلّدية.</li>
+            <li>يضمّ المثبّت حزمة Microsoft الرسمية Visual C++ 2015–2022 x64 ويثبّتها فقط عند
+              غيابها، فلا يفشل التثبيت النظيف بعد الآن بسبب ملف runtime مفقود.</li>
+            <li>يتضمّن كل إصلاحات 0.5.2 أدناه.</li>
+          </ul>
+
+          <h2>0.5.2 — 9 نوفمبر 2026</h2>
+          <ul>
+            <li>YouTube وتنزيلات الفيديو: بداية أسرع، وتعامل أفضل مع قوائم التشغيل، ومشغّلات
+              مضمّنة تعمل، ورسائل أوضح عندما تحتاج صيغة ما إلى ffmpeg.</li>
+            <li>أعطال وتجمّدات أقل: تغيّر الشاشات في Windows، وفشل بدء Direct3D، والحافظة
+              العالقة، والإغلاق أثناء التنزيل.</li>
+            <li>سرعة كاملة على الأقراص البطيئة، وحفظ حالة الاستئناف لم يعد يوقف الاتصالات.</li>
+            <li>التورنت: عمودا Peers وShare ratio، والتورنت المنتهي يحرّر ملفاته.</li>
+            <li>أنواع ملفات أكثر بكثير تنتقل من المتصفح افتراضياً، منها نماذج الذكاء الاصطناعي
+              وملفات 3D وCAD والتصميم وRAW والكتب الإلكترونية وصور الأقراص.</li>
+            <li>أسماء الملفات العربية وغير اللاتينية القادمة من المتصفح تصل مقروءة.</li>
+            <li>نقل/إعادة تسمية يعمل مع عدة تنزيلات محددة، و«إيقاف» يمنع قائمة الانتظار من
+              إعادة تشغيل التنزيل.</li>
+          </ul>
+
+          <h2>0.5.1 — 8 نوفمبر 2026</h2>
+          <ul>
+            <li>زر تنزيل الفيديو يعمل على YouTube في Chrome وEdge وBrave وOpera وVivaldi
+              إضافة إلى Firefox.</li>
+            <li>يتبع الزر الفيديو الذي يُعرض فعلاً عندما يغيّر YouTube الفيديو دون إعادة تحميل
+              الصفحة.</li>
+            <li>«الوسائط في هذه الصفحة» تشرح سبب عدم وجود ملف لمشغّل بثّ متقطع.</li>
+          </ul>
+
+          <h2>0.5.0 — 8 نوفمبر 2026</h2>
+          <ul>
+            <li>السمات: تسع سمات مدمجة ودعم لملفات السمات الخاصة بك.</li>
+            <li>التحكم عن بعد ووضع خادم بلا واجهة لتنزيل الملفات على جهاز آخر.</li>
+            <li>لغات أكثر، منها واجهة عربية كاملة من اليمين إلى اليسار.</li>
+          </ul>
+
+          <p class="note">NOOR Download 0.5.2 Hotfix هو الإصدار المستقر الحالي. هناك عمل أحدث
+            قيد التطوير وغير متاح للتنزيل بعد.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="../assets/logo.png" width="34" height="34" alt="">
+            <span>NOOR Download</span>
+          </div>
+          <p class="footer-tag">مدير التنزيلات لنظام Windows.</p>
+        </div>
+        <div class="footer-col">
+          <h3>المنتج</h3>
+        <a href="../index.html#features">المزايا</a>
+        <a href="../index.html#screenshots">لقطات الشاشة</a>
+        <a href="../index.html#download">التنزيل</a>
+        <a href="../index.html#install">التثبيت</a>
+        </div>
+        <div class="footer-col">
+          <h3>المصادر</h3>
+        <a href="changelog.html">سجل التغييرات</a>
+        <a href="faq.html">الأسئلة الشائعة</a>
+        <a href="../index.html#support">الدعم</a>
+        <a href="../index.html#requirements">متطلبات النظام</a>
+        </div>
+        <div class="footer-col">
+          <h3>قانوني</h3>
+          <a href="../privacy.html">سياسة الخصوصية</a>
+          <a href="../terms.html">شروط الاستخدام</a>
+          <a href="https://www.gnu.org/licenses/gpl-3.0.html" target="_blank" rel="noopener">الرخصة (GPL-3.0)</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> NOOR Download · NOOR Download نسخة متفرّعة من Mister Download Manager لأحمد نفزاوي، بموجب رخصة GNU العامة الإصدار 3 أو أحدث.</span>
+        <a href="https://github.com/anefzaoui/misterdownloadmanager" target="_blank" rel="noopener">Mister Download Manager</a>
+      </div>
+    </div>
+  </footer>
+  <script src="../assets/site.js"></script>
+</body>
+</html>
