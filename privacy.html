@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Privacy policy - NOOR Download</title>
-  <meta name="description" content="How NOOR Download and this website handle data: no cookies, no analytics, no account.">
+  <title>Chrome extension privacy policy - NOOR Download</title>
+  <meta name="description" content="What the NOOR Download Chrome extension processes, where download data and cookies go, what it stores, and how to disable or remove it.">
   <meta name="theme-color" content="#7c3aed">
   <link rel="canonical" href="https://abdulwahidahmed948-ctrl.github.io/noor-download-site/privacy.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="NOOR Download">
-  <meta property="og:title" content="Privacy policy - NOOR Download">
-  <meta property="og:description" content="How NOOR Download and this website handle data: no cookies, no analytics, no account.">
+  <meta property="og:title" content="Chrome extension privacy policy - NOOR Download">
+  <meta property="og:description" content="What the NOOR Download Chrome extension processes, where download data and cookies go, what it stores, and how to disable or remove it.">
   <meta property="og:url" content="https://abdulwahidahmed948-ctrl.github.io/noor-download-site/privacy.html">
   <meta property="og:image" content="https://abdulwahidahmed948-ctrl.github.io/noor-download-site/assets/og.png">
   <meta property="og:image:width" content="1200">
@@ -49,87 +49,75 @@
       <div class="wrap">
         <div class="prose">
           <p class="kicker">Privacy</p>
-          <h1 style="font-size:clamp(2rem,4vw,3rem)">Privacy policy</h1>
-          <p class="sub">Last updated: 30 November 2026</p>
+          <h1 style="font-size:clamp(2rem,4vw,3rem)">Chrome extension privacy policy</h1>
+          <p class="sub">NOOR Download for Chrome (Manifest V3) &middot; Effective 1 December 2026</p>
 
-          <h2>This website</h2>
-          <p>This is a static website. It sets no cookies, uses no analytics, and loads no fonts,
-            scripts or images from third parties. Nothing you read here is profiled.</p>
+          <p>This policy explains what the NOOR Download Chrome extension processes, why, where that information goes, and what it keeps. The extension&rsquo;s single purpose is to connect Chrome to the NOOR Download Windows application and hand off eligible browser downloads and supported media downloads. It also covers the local desktop application it talks to and this website.</p>
 
-          <h2>Hosting</h2>
-          <p>The site is hosted by GitHub Pages. GitHub receives your IP address and standard
-            request details when you visit, and may keep them in its server logs for security. See
-            the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
-            target="_blank" rel="noopener">GitHub Privacy Statement</a>.</p>
-
-          <h2>Downloads</h2>
-          <p>The installer is served by GitHub Pages from this project&rsquo;s repository. GitHub
-            handles the request under the same privacy statement. We do not run a separate download
-            server and do not track downloads.</p>
-
-          <h2>The application</h2>
+          <h2>Information the extension processes</h2>
+          <p>The extension acts only on downloads and media you choose to use. It does not read page content for advertising and does not build a profile of your browsing.</p>
           <ul>
-            <li>NOOR Download has no account and no sign-in.</li>
-            <li>Your settings and download list are stored on your own PC.</li>
-            <li>When it checks for updates, it requests the latest release information from GitHub.</li>
-            <li>Video downloads use yt-dlp and contact the sites you choose to download from.</li>
-            <li>We do not receive your download history, file names or browsing activity.</li>
+            <li><strong>Download addresses and redirects.</strong> The URL you download, the final URL after redirects, and the redirect chain, so the desktop app can fetch the same file rather than a page or an error.</li>
+            <li><strong>Request details.</strong> The request method, headers such as <code>Content-Type</code>, <code>User-Agent</code> and range, and &mdash; for a form download &mdash; the posted form body, so the app can repeat the request with the same result.</li>
+            <li><strong>Response details.</strong> Status, content type, length, <code>Content-Disposition</code> and redirect information, to decide whether an answer is a file worth handing over.</li>
+            <li><strong>File details.</strong> The suggested file name, size and MIME type, to name and queue the download in the app.</li>
+            <li><strong>Cookies.</strong> When a file needs your signed-in session, the extension reads the cookies that would be sent to that exact URL. Cookies can contain session or authentication information. They are passed with that download to the local app and are not stored by the extension.</li>
+            <li><strong>Page media.</strong> On a page, the extension inspects HTML5 video and audio elements, their addresses, size and duration, and may request a media playlist or manifest with the page&rsquo;s cookies to list the available qualities. DRM-protected streams, <code>blob:</code> players and inaccessible media are reported, not bypassed.</li>
+            <li><strong>Selected links.</strong> Only when you choose a right-click command, the extension reads the links in the page or selection and sends them to the app.</li>
+            <li><strong>Browser and proxy context.</strong> The browser name and version are sent to the app. If you turn on &ldquo;use the browser&rsquo;s proxy/VPN&rdquo;, the extension reads the browser&rsquo;s proxy configuration, read-only, so the app can use the same route.</li>
+            <li><strong>Settings and status.</strong> Capture on/off, pause state, popup language, last connection status, a declined-download reason, cached app rules, the optional remote pairing and the proxy switch are kept in local browser storage.</li>
           </ul>
 
-          <h2>Browser extension</h2>
-          <p>NOOR Download for Chrome is a local bridge to the desktop application. It contains no
-            analytics, advertising or tracking code, and it does not send your data to us.</p>
+          <h2>Where the information goes</h2>
+          <p>Download data, cookies and media information go to the NOOR Download application on the same computer through Chrome&rsquo;s native-messaging host <code>com.noordownload.host</code>. The host passes them to the app over a loopback-only, token-authenticated channel. No public port is opened.</p>
+          <p>As part of normal browsing, the extension may request the download or media URL itself, with the site&rsquo;s cookies, to inspect headers or a media manifest, and may request a proxy auto-config (PAC) script when proxy mirroring is on. Those requests go to the site or PAC address involved, not to us.</p>
+          <p>If you pair the app with another NOOR Download server, the extension sends that download&rsquo;s URL and your pairing token to the server address you entered, using the address&rsquo;s own scheme (the popup&rsquo;s example uses HTTPS). This transfer is off by default and happens only after you pair a server. Cookies are not sent there.</p>
+          <p>The extension does not send data to a developer-operated server and contains no analytics, advertising, profiling or tracking code. It does not sell data.</p>
 
-          <h3>What it accesses, and why</h3>
+          <h2>Permissions and why they are needed</h2>
           <ul>
-            <li><strong>Downloads.</strong> When Chrome starts a download, the extension reads its
-              URL, final URL, referrer, file name, size and MIME type, and observes the request and
-              response headers it needs to recognise the file and reproduce a form submission, so
-              the desktop app can fetch the same file.</li>
-            <li><strong>Cookies for that download.</strong> If the file needs your signed-in session,
-              it reads the cookies that would be sent to that exact URL and passes them with the
-              download.</li>
-            <li><strong>Page media.</strong> On a page it inspects HTML5 video and audio elements,
-              their addresses, size and duration, and may request a media playlist or manifest with
-              the page's cookies to list the available qualities. DRM-protected streams are reported,
-              not bypassed.</li>
-            <li><strong>Selected links.</strong> Only when you choose a right-click command, it reads
-              the links in the page or selection.</li>
-            <li><strong>Browser and proxy context.</strong> It sends the browser's name and version to
-              the app. If you turn on &ldquo;use the browser's proxy/VPN&rdquo;, it reads the browser's
-              proxy configuration, read-only, so the app can use the same route.</li>
-            <li><strong>Settings and status.</strong> Capture on/off, paused state, popup language,
-              last connection status and the reason a download was declined are stored in
-              <code>chrome.storage.local</code>; a short media list is kept in
-              <code>chrome.storage.session</code> for the open tab.</li>
+            <li><strong>downloads</strong> &mdash; detect Chrome downloads, pause one while the app decides, cancel Chrome&rsquo;s copy only after the app accepts it, and release or clean up that hand-off.</li>
+            <li><strong>contextMenus</strong> &mdash; add the five NOOR commands to Chrome&rsquo;s right-click menu: link or image, video or audio, send link, selected links and all page links. They run only when you click them.</li>
+            <li><strong>nativeMessaging</strong> &mdash; the only channel to the local desktop app.</li>
+            <li><strong>storage</strong> &mdash; keep the settings, status, cached rules and optional pairing listed above. No browsing history is stored.</li>
+            <li><strong>webRequest</strong> &mdash; observe request and response metadata (form bodies, headers, redirects, proxy authentication) to recognise downloads and media. On Chromium it only observes; on Firefox it can cancel a request the app has accepted.</li>
+            <li><strong>scripting</strong> &mdash; inspect HTML5 media elements in frames, read selected links, and inject the extension&rsquo;s own packaged <code>video.js</code>/<code>page.js</code> into tabs already open at install or update. No remote code is executed.</li>
+            <li><strong>cookies</strong> &mdash; read the cookies for the exact download URL when an authenticated download needs them.</li>
+            <li><strong>declarativeNetRequestWithHostAccess</strong> &mdash; session-only rules that mark the file types you chose to hand over (for example PDF or MP3) as attachments, so Chrome passes them to the download hand-off instead of opening them.</li>
+            <li><strong>proxy</strong> &mdash; read the browser&rsquo;s proxy configuration, read-only, only after you enable proxy mirroring. The extension never changes the proxy.</li>
+            <li><strong>Host permission (<code>&lt;all_urls&gt;</code>)</strong> &mdash; downloads and media can come from any website; the content scripts and the APIs above need the page and its response.</li>
           </ul>
 
-          <h3>What is sent, and where</h3>
-          <p>For a download, the extension sends its URL, final URL, referrer, the cookies for that
-            URL, file name, size, MIME type, the posted form body when there is one, the browser's
-            name and version, and the proxy details when you enabled them. All of it goes only to
-            the NOOR Download application on the same computer through Chrome's native-messaging
-            host (<code>com.noordownload.host</code>); the host passes it to the app over a
-            loopback-only, token-authenticated channel. Unless you pair another NOOR server (see
-            below), it is not sent to us or to any third party, and it is not sold.</p>
-          <p>If you pair the app with another NOOR Download server, the extension sends that
-            download's URL and your pairing token to the server address you entered, over HTTPS.
-            That transfer is your choice and is off until you pair a server; cookies are not sent
-            there.</p>
+          <h2>What is stored, and for how long</h2>
+          <p><code>chrome.storage.local</code> keeps the capture switch, pause state, popup language, last status, declined reason, cached app rules, the optional remote pairing and the proxy switch until you remove the extension or clear its data. <code>chrome.storage.session</code> keeps a short media list for the open tab. The popup language is also kept in <code>localStorage</code>.</p>
+          <p>Request, proxy and media details used for a hand-off are kept in memory only and expire within minutes. The extension does not store cookies, file contents or a browsing history. Files you download stay in the folder you chose in the desktop app.</p>
 
-          <h3>What is kept</h3>
-          <p>Settings and status stay in local browser storage until you remove the extension or
-            clear its data. Short-lived request, proxy and media details are kept in memory only and
-            expire within minutes. The extension does not store cookies or a browsing history. Files
-            you download stay in the folder you chose in the desktop app.</p>
+          <h2>Analytics, advertising and profiling</h2>
+          <p>There is no analytics, advertising, profiling or tracking in the extension, and no browsing history is kept or sold. The extension does not use your data for creditworthiness or lending.</p>
+
+          <h2>Your choices</h2>
+          <ul>
+            <li>Turn off <strong>Take downloads from this browser</strong> in the popup; downloads then stay with Chrome.</li>
+            <li>Turn off <strong>Send downloads through this browser&rsquo;s proxy or VPN extension</strong>; the browser&rsquo;s proxy is no longer read.</li>
+            <li>Unpair a remote NOOR server in the popup; the pairing token is removed.</li>
+            <li>Disable or remove the extension in <code>chrome://extensions</code>, or right-click its toolbar icon and choose <strong>Remove</strong>. Removing it clears its local storage; files already downloaded remain.</li>
+            <li>Clear the extension&rsquo;s data from its details page in <code>chrome://extensions</code>.</li>
+          </ul>
+
+          <h2>Security</h2>
+          <p>Native messaging is local to your computer; the host checks the calling extension&rsquo;s origin and the app&rsquo;s local channel is loopback-only and token-authenticated. The optional remote pairing uses the address you enter and a token you create. The extension does not open a public network port.</p>
+
+          <h2>Children</h2>
+          <p>The extension is a general-purpose download tool, not directed at children. It has no account and does not knowingly collect personal information from children.</p>
 
           <h2>Contact</h2>
-          <p>Questions about this policy can be opened on the <a href="https://github.com/abdulwahidahmed948-ctrl/noor-download-site/issues" target="_blank"
-            rel="noopener">public issue tracker</a>. Issue reports are public, so do not include
-            personal information.</p>
+          <p>Privacy questions can be opened on the <a href="https://github.com/abdulwahidahmed948-ctrl/noor-download-site/issues" target="_blank" rel="noopener">public issue tracker</a>. Reports are public, so do not include personal information, passwords or cookies.</p>
 
           <h2>Changes</h2>
-          <p>If this policy changes, the date at the top of this page changes with it.</p>
+          <p>If this policy changes, the date at the top changes with it. Material changes are described on this page.</p>
+
+          <h2>This website and the desktop application</h2>
+          <p>This website is static: it sets no cookies and uses no analytics; GitHub Pages receives standard request data as its host (see the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub Privacy Statement</a>). The installer is served by GitHub Pages. The desktop application has no account; its settings and download list stay on your PC, and its update check contacts GitHub.</p>
         </div>
       </div>
     </section>
